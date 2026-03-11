@@ -1,0 +1,11 @@
+{
+	"id": "annotation-splitter",
+	"name": "批注拆分器",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "将微信读书批注文件拆分为独立的原子化笔记，支持增量更新。",
+	"author": "User",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
